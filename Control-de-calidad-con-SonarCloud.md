@@ -1,5 +1,7 @@
 # Informe de trabajo realizado para configurar SonarCloud y resolver incidencias
 
+***
+
 ## 1. Fork del Repositorio de la Interfaz (GUI)
 Primero, se debe hacer un fork del repositorio original, que se encuentra en la organización UExGPSASEE de GitHub, a la cuenta personal. Esto permitirá trabajar en una copia del proyecto sin afectar el repositorio original.
 
@@ -41,6 +43,8 @@ Una vez que las incidencias hayan sido solucionadas y revisadas, se realiza un m
 
 ## 7. Ejecución de Nuevo Análisis
 Con todos los cambios integrados en `main`, se activa automáticamente el análisis de SonarCloud a través de la GitHub Action configurada. SonarCloud detecta las mejoras y muestra una reducción en las incidencias en la sección de `Activity` del proyecto.
+
+***
 
 # Resultados
 Después de realizar los cambios y ejecutar un nuevo análisis en SonarCloud, se observó una reducción en el número de incidencias, pasando de 23 a 19. Todas las incidencias resueltas ahora tienen el estado **FIXED**. 
