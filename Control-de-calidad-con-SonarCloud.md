@@ -1,6 +1,6 @@
 # Informe de trabajo realizado para configurar SonarCloud y resolver incidencias
 
-## 1. Fork del Repositorio de la GUI
+## 1. Fork del Repositorio de la Interfaz (GUI)
 Primero, se debe hacer un fork del repositorio original, que se encuentra en la organización UExGPSASEE de GitHub, a la cuenta personal. Esto permitirá trabajar en una copia del proyecto sin afectar el repositorio original.
 
 ## 2. Inicio de Sesión en SonarCloud
@@ -36,4 +36,12 @@ Se identifican y solucionan cuatro incidencias en el código. Las incidencias qu
 Una vez que las incidencias hayan sido solucionadas y revisadas, se realiza un merge de la rama de trabajo a `develop`. Posteriormente, se realiza otro merge de `develop` a `main`. Este flujo de trabajo ayuda a mantener la estabilidad del código en la rama principal.
 
 ## 7. Ejecución de Nuevo Análisis
-Con todos los cambios integrados en `main`, se activa automáticamente el análisis de SonarCloud a través de la GitHub Action configurada. SonarCloud detecta las mejoras y muestra una reducción en las incidencias en la sección de `Activity` del proyecto, yendo de 23 incidencias a 19.
+Con todos los cambios integrados en `main`, se activa automáticamente el análisis de SonarCloud a través de la GitHub Action configurada. SonarCloud detecta las mejoras y muestra una reducción en las incidencias en la sección de `Activity` del proyecto.
+
+# Resultados
+Después de realizar los cambios y ejecutar un nuevo análisis en SonarCloud, se observó una reducción en el número de incidencias, pasando de 23 a 19. Todas las incidencias resueltas ahora tienen el estado **FIXED**. 
+
+## Beneficios en la Integración Continua
+- **Mejora de la Calidad del Código**: La reducción de incidencias y la corrección de errores críticos mejoran la calidad general del código.
+- **Automatización del Proceso de Análisis**: La integración con GitHub Actions permite que cada cambio en el código sea automáticamente analizado, asegurando que las nuevas incidencias sean detectadas y resueltas rápidamente.
+- **Eficiencia en el Desarrollo**: La detección temprana de problemas y la automatización del análisis reducen el tiempo y esfuerzo necesarios para mantener la calidad del código, permitiendo a los desarrolladores centrarse en nuevas funcionalidades y mejoras.
