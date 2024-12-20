@@ -3,16 +3,16 @@
 ## Pasos Detallados
 
 ### 1. Fork del Repositorio
-Primero, se debe hacer un fork del repositorio original, que se encuentra en la organización UEx de GitHub, a tu cuenta personal. Esto permitirá trabajar en una copia del proyecto sin afectar el repositorio original.
+Primero, se debe hacer un fork del repositorio original, que se encuentra en la organización UExGPSASEE de GitHub, a la cuenta personal. Esto permitirá trabajar en una copia del proyecto sin afectar el repositorio original.
 
 ### 2. Inicio de Sesión en SonarCloud
 Se accede a SonarCloud y se utiliza la cuenta personal de GitHub para iniciar sesión. Esto facilita la integración entre GitHub y SonarCloud, permitiendo que SonarCloud acceda al repositorio.
 
 ### 3. Creación de la Organización y Análisis del Proyecto
-Dentro de SonarCloud, se crea una nueva organización vinculada a la cuenta de GitHub. Luego, se selecciona el proyecto del fork de GitHub y se elige la opción de "Previous version" para iniciar el análisis del código. Esto configurará el proyecto en SonarCloud para que pueda ser analizado.
+Dentro de SonarCloud, se crea una nueva organización vinculada a la cuenta de GitHub. Luego, se selecciona el proyecto del fork de GitHub y se elige la opción de "**Previous version**" para iniciar el análisis del código. Esto configurará el proyecto en SonarCloud para que pueda ser analizado.
 
 ### 4. Configuración del Método de Análisis
-En el proyecto de SonarCloud, se navega a `Administration > Analysis Method`. Aquí, se desactiva el análisis automático. Esto es crucial para poder integrar SonarCloud con el sistema de Integración Continua (CI). Luego, se selecciona **GitHub Actions** como el método de análisis y sigue los pasos proporcionados para configurar la integración.
+En el proyecto de SonarCloud, se navega a `Administration > Analysis Method`. Aquí, se desactiva el análisis automático. Esto es crucial para poder integrar SonarCloud con el sistema de Integración Continua (CI). Luego, se selecciona **GitHub Actions** como el método de análisis y se siguen los pasos proporcionados para configurar la integración según el tipo de proyecto. En este caso, ya que el proyecto está hecho con Next.js usando TypeScript, se selecciona "Other".
 
 ### 5. Solución de Incidencias
 Se identifican y solucionan cuatro incidencias en el código. Las incidencias que se seleccionan para ser solucionadas deben ir de mayor a menor severidad. Se realizan estos cambios en una rama distinta de `main`, siguiendo el proceso de desarrollo definido en la asignatura. Esto asegura que los cambios sean revisados y probados antes de ser integrados en la rama principal.
